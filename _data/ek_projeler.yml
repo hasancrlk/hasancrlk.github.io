@@ -3,13 +3,13 @@ tr:
   - kategori: ticari
     baslik: "Kafe işletmesi için dijital altyapı"
     durum: "Ticari proje · kapalı kaynak"
-    ozet: "İki kişilik ekiple sıfırdan kurduğumuz sistem: App Store ve Google Play'de yayında olan müşteri uygulaması, ERP ve takip sistemi, kasa uygulaması, online ödeme ve e-Arşiv entegrasyonları."
+    ozet: "İki kişilik ekiple sıfırdan kurduğumuz sistem: müşteri mobil uygulaması, ERP ve kasa uygulaması."
     etiketler: ["Mobil", "ERP", "Kasa", "Ödeme"]
   - kategori: ticari
     baslik: "Haber portalı"
     durum: "Müşteri projesi · kapalı kaynak"
-    ozet: "Manşet, kategori, köşe yazarları, arama ve RSS içeren haber sitesi; iki adımlı doğrulamalı yazı yönetim paneli."
-    etiketler: ["Web", "Yönetim paneli", "2FA", "RSS"]
+    ozet: "Manşet, kategori, köşe yazarları, arama ve yönetim paneli olan haber sitesi."
+    etiketler: ["Web", "Yönetim paneli"]
   - kategori: guvenlik
     baslik: "Adli Medya Analiz Aracı"
     durum: "Masaüstü uygulaması"
@@ -18,24 +18,24 @@ tr:
   - kategori: guvenlik
     baslik: "Görüntü Sahteciliği Tespit Aracı ve HCFusion"
     durum: "Bilgisayar Mühendisliği Proje Tasarımı · sürüyor"
-    ozet: "Gerçek fotoğraflarda yapay zekâ ya da düzenleme araçlarıyla yapılan içerik değişikliklerini tespit eden adli bilişim aracı. Hazır eğitilmiş tespit modellerini, kendi eğittiğim füzyon modeli HCFusion ile birleştiriyor."
-    etiketler: ["Python", "TruFor", "HCFusion", "Google Colab"]
+    ozet: "Gerçek fotoğraflarda yapay zekâ ya da düzenleme araçlarıyla yapılan içerik değişikliklerini tespit eden adli bilişim aracı. Kendi eğittiğim HCFusion modelini kullanıyor."
+    etiketler: ["Python", "HCFusion", "Görüntü işleme"]
   - kategori: donanim
     baslik: "Duyar: Ev Seslerini Tanıyan Cihaz"
     durum: "Gömülü Sistemler dersi projesi"
-    ozet: "İşitme engelliler için kapı tıklaması, kapı zili ve bebek ağlamasını tanıyıp telefona bildirim gönderen cihaz. Ses, ESP32-S3 üzerinde çalışan modelle cihazın içinde tanınıyor; sonuçlar MQTT ile panele aktarılıyor."
-    etiketler: ["ESP32-S3", "Edge Impulse", "MQTT", "ntfy"]
+    ozet: "İşitme engelliler için kapı tıklaması, kapı zili ve bebek ağlamasını tanıyıp telefona bildirim gönderen cihaz."
+    etiketler: ["ESP32-S3", "Edge Impulse"]
 en:
   - kategori: ticari
     baslik: "Digital infrastructure for a café business"
     durum: "Commercial project · closed source"
-    ozet: "A system built from scratch by a team of two: a customer app live on the App Store and Google Play, an ERP and tracking system, a point-of-sale app, and online payment and e-invoice integrations."
+    ozet: "A system built from scratch by a team of two: a customer mobile app, an ERP and a point-of-sale app."
     etiketler: ["Mobile", "ERP", "POS", "Payments"]
   - kategori: ticari
     baslik: "News portal"
     durum: "Client project · closed source"
-    ozet: "News site with headlines, categories, columnists, search and RSS, plus an editorial panel protected by two-step verification."
-    etiketler: ["Web", "Admin panel", "2FA", "RSS"]
+    ozet: "News site with headlines, categories, columnists, search and an editorial panel."
+    etiketler: ["Web", "Admin panel"]
   - kategori: guvenlik
     baslik: "Forensic Media Analysis Tool"
     durum: "Desktop application"
@@ -44,10 +44,10 @@ en:
   - kategori: guvenlik
     baslik: "Image Forgery Detection Tool and HCFusion"
     durum: "Computer Engineering Project Design · ongoing"
-    ozet: "A digital forensics tool that detects content changes made to real photographs with AI or editing software. It combines pre-trained detection models with HCFusion, a fusion model I trained myself."
-    etiketler: ["Python", "TruFor", "HCFusion", "Google Colab"]
+    ozet: "A digital forensics tool that detects content changes made to real photographs with AI or editing software. It uses HCFusion, a model I trained myself."
+    etiketler: ["Python", "HCFusion", "Computer vision"]
   - kategori: donanim
     baslik: "Duyar: A Device That Recognises Household Sounds"
     durum: "Embedded Systems course project"
-    ozet: "Recognises door knocks, doorbells and a crying baby for people with hearing loss and notifies their phone. The model runs on the ESP32-S3 itself, and results are sent to a dashboard over MQTT."
-    etiketler: ["ESP32-S3", "Edge Impulse", "MQTT", "ntfy"]
+    ozet: "Recognises door knocks, doorbells and a crying baby for people with hearing loss and notifies their phone."
+    etiketler: ["ESP32-S3", "Edge Impulse"]
