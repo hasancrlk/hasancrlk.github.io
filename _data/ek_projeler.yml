@@ -1,0 +1,53 @@
+# Yazısı olmayan (kapalı kaynak ya da süren) projelerin kartları
+tr:
+  - kategori: ticari
+    baslik: "Kafe işletmesi için dijital altyapı"
+    durum: "Ticari proje · kapalı kaynak"
+    ozet: "İki kişilik ekiple sıfırdan kurduğumuz sistem: App Store ve Google Play'de yayında olan müşteri uygulaması, ERP ve takip sistemi, kasa uygulaması, online ödeme ve e-Arşiv entegrasyonları."
+    etiketler: ["Mobil", "ERP", "Kasa", "Ödeme"]
+  - kategori: ticari
+    baslik: "Haber portalı"
+    durum: "Müşteri projesi · kapalı kaynak"
+    ozet: "Manşet, kategori, köşe yazarları, arama ve RSS içeren haber sitesi; iki adımlı doğrulamalı yazı yönetim paneli."
+    etiketler: ["Web", "Yönetim paneli", "2FA", "RSS"]
+  - kategori: guvenlik
+    baslik: "Adli Medya Analiz Aracı"
+    durum: "Masaüstü uygulaması"
+    ozet: "Yapay zekâyla ya da düzenleme araçlarıyla değiştirilmiş görüntü, ses ve videoyu tespit edip adli rapor üreten uygulama."
+    etiketler: ["Adli bilişim", "Görüntü işleme", "Deepfake tespiti"]
+  - kategori: guvenlik
+    baslik: "Görüntü Sahteciliği Tespit Aracı ve HCFusion"
+    durum: "Bilgisayar Mühendisliği Proje Tasarımı · sürüyor"
+    ozet: "Gerçek fotoğraflarda yapay zekâ ya da düzenleme araçlarıyla yapılan içerik değişikliklerini tespit eden adli bilişim aracı. Hazır eğitilmiş tespit modellerini, kendi eğittiğim füzyon modeli HCFusion ile birleştiriyor."
+    etiketler: ["Python", "TruFor", "HCFusion", "Google Colab"]
+  - kategori: donanim
+    baslik: "Duyar: Ev Seslerini Tanıyan Cihaz"
+    durum: "Gömülü Sistemler dersi projesi"
+    ozet: "İşitme engelliler için kapı tıklaması, kapı zili ve bebek ağlamasını tanıyıp telefona bildirim gönderen cihaz. Ses, ESP32-S3 üzerinde çalışan modelle cihazın içinde tanınıyor; sonuçlar MQTT ile panele aktarılıyor."
+    etiketler: ["ESP32-S3", "Edge Impulse", "MQTT", "ntfy"]
+en:
+  - kategori: ticari
+    baslik: "Digital infrastructure for a café business"
+    durum: "Commercial project · closed source"
+    ozet: "A system built from scratch by a team of two: a customer app live on the App Store and Google Play, an ERP and tracking system, a point-of-sale app, and online payment and e-invoice integrations."
+    etiketler: ["Mobile", "ERP", "POS", "Payments"]
+  - kategori: ticari
+    baslik: "News portal"
+    durum: "Client project · closed source"
+    ozet: "News site with headlines, categories, columnists, search and RSS, plus an editorial panel protected by two-step verification."
+    etiketler: ["Web", "Admin panel", "2FA", "RSS"]
+  - kategori: guvenlik
+    baslik: "Forensic Media Analysis Tool"
+    durum: "Desktop application"
+    ozet: "Detects images, audio and video altered with AI or editing tools and produces a forensic report."
+    etiketler: ["Digital forensics", "Computer vision", "Deepfake detection"]
+  - kategori: guvenlik
+    baslik: "Image Forgery Detection Tool and HCFusion"
+    durum: "Computer Engineering Project Design · ongoing"
+    ozet: "A digital forensics tool that detects content changes made to real photographs with AI or editing software. It combines pre-trained detection models with HCFusion, a fusion model I trained myself."
+    etiketler: ["Python", "TruFor", "HCFusion", "Google Colab"]
+  - kategori: donanim
+    baslik: "Duyar: A Device That Recognises Household Sounds"
+    durum: "Embedded Systems course project"
+    ozet: "Recognises door knocks, doorbells and a crying baby for people with hearing loss and notifies their phone. The model runs on the ESP32-S3 itself, and results are sent to a dashboard over MQTT."
+    etiketler: ["ESP32-S3", "Edge Impulse", "MQTT", "ntfy"]

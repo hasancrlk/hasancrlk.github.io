@@ -4,10 +4,11 @@
 {%- endcomment -%}
 {%- assign t = site.data.metin[include.L] -%}
 {%- assign sirali = include.liste | sort: "sira" -%}
-{%- assign kategoriler = "guvenlik,backend,mobil-web,donanim" | split: "," -%}
+{%- assign kategoriler = "ticari,guvenlik,backend,mobil-web,donanim" | split: "," -%}
 {%- for k in kategoriler -%}
   {%- assign grup = sirali | where: "kategori", k -%}
-  {%- if grup.size > 0 %}
+  {%- assign ekler = site.data.ek_projeler[include.L] | where: "kategori", k -%}
+  {%- if grup.size > 0 or ekler.size > 0 %}
   <h3 class="kategori">{{ t.kategoriler[k] }}</h3>
   <div class="kartlar">
     {%- for p in grup %}
@@ -16,6 +17,14 @@
       <span class="kart-ozet">{{ p.kisa }}</span>
       <span class="etiketler">{% for e in p.teknolojiler limit: 4 %}<span>{{ e }}</span>{% endfor %}</span>
     </a>
+    {%- endfor %}
+    {%- for p in ekler %}
+    <div class="kart sabit">
+      <span class="kart-baslik">{{ p.baslik }}</span>
+      <span class="kart-durum">{{ p.durum }}</span>
+      <span class="kart-ozet">{{ p.ozet }}</span>
+      <span class="etiketler">{% for e in p.etiketler %}<span>{{ e }}</span>{% endfor %}</span>
+    </div>
     {%- endfor %}
   </div>
   {%- endif -%}

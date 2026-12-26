@@ -3,11 +3,11 @@ layout: default
 lang: en
 alt_url: /
 title: Hasan Carlak
-description: Final-year computer engineering student. Projects and write-ups on cybersecurity, digital forensics and secure software development.
+description: Final-year computer engineering student. Projects and write-ups on software development, cybersecurity and digital forensics.
 ---
 <div class="giris">
   <h1>Hi, I'm Hasan Carlak.</h1>
-  <p class="unvan">Final-year Computer Engineering student at Düzce University, Türkiye. I work on cybersecurity, digital forensics and secure software development.</p>
+  <p class="unvan">Final-year Computer Engineering student at Düzce University, Türkiye. I work on software development, cybersecurity and digital forensics.</p>
   <div class="baglantilar">
     <a class="dugme" href="#projeler">My projects</a>
     <a class="dugme ikincil" href="https://github.com/hasancrlk">GitHub</a>
@@ -17,22 +17,58 @@ description: Final-year computer engineering student. Projects and write-ups on 
 
 <section id="projeler">
   <h2>Projects</h2>
-  <p>Every project has its own page and write-up. The full source code is on my GitHub account.</p>
+  <p>Each open-source project has its own write-up, with the code on my GitHub account. Projects without a write-up are not public.</p>
   {% include proje-kartlari.html liste=site.projects L="en" %}
 </section>
 
 <section id="hakkimda">
   <h2>About</h2>
-  <p>My focus is cybersecurity and digital forensics: network security, threat analysis, mobile device investigation, forensic imaging, RAM analysis and data recovery. I combine a security-first mindset with software development and build end-to-end solutions on the web and mobile side.</p>
-  <p>On this site I share what I have learned from my own projects. Each write-up explains the problem the project solves, how it works and where its limits are. Bug bounty and CTFs are also among my interests.</p>
+  <p>Together with a teammate I built the digital infrastructure of a café business from scratch: the mobile app that is live today, the ERP and tracking system, and the external integrations. During my cybersecurity internship I wrote security tools, and I earned an international digital forensics certification in mobile device examination.</p>
+  <p>My security background means I apply secure development principles to everything I build. I see AI as a tool that, used well, makes an engineer faster and more productive.</p>
+  <p>The write-ups on this site explain the problem each project solves, how it works and where its limits are. Bug bounty and CTFs are also among my interests.</p>
 </section>
 
 <section id="deneyim">
   <h2>Experience</h2>
   <ul class="deneyim">
-    <li><strong>EMT Cyber · Intern</strong><span>Consolidated my cybersecurity knowledge and gained hands-on experience with digital forensics through real field scenarios, forensic investigations and case analysis. The seven security projects on this site were written during this period.</span></li>
-    <li><strong>Siber Vatan Program · Turkish Development Agencies</strong><span>Intensive hands-on training in Linux administration, network security and penetration testing.</span></li>
-    <li><strong>MEKATEK Community · UAV Team (2+ years)</strong><span>Software team of the unmanned aerial vehicle team: deep learning-based computer vision and autonomous system integration.</span></li>
+    <li><strong>Full-Stack Developer · Café business (commercial project)</strong><em>08/2026 – 12/2026</em><span>Led the digital transformation of the business in a team of two: the live customer mobile app and its ordering and payment infrastructure. Built the ERP that manages sales, stock, campaigns and reporting in one place, along with the point-of-sale app. Integrated online payment, e-Archive invoicing and food delivery platforms, and carried out security hardening.</span></li>
+    <li><strong>Cybersecurity and Digital Forensics Intern · EMT Cyber</strong><em>08/2026 – 09/2026</em><span>Built, under a mentor, the seven tools written up on this site. Completed training and certification in mobile device imaging, data analysis and evidence reporting with MSAB XRY and XAMN. Wrote a retrospective Log4Shell (CVE-2021-44228) analysis report on QRadar SIEM.</span></li>
+    <li><strong>Semi-finalist · Türkiye Siber Vatan Program (Western Black Sea Development Agency)</strong><em>11/2025 – 06/2026</em><span>Selected by entrance exam; completed 7 months of training in Linux, network security and penetration testing, and reached the semi-finals in the program's CTF competitions.</span></li>
+    <li><strong>Software and Computer Vision Team · MEKATEK Community UAV Team</strong><em>2022 – 2024</em><span>Developed real-time object detection and target tracking with Python, OpenCV and YOLO; worked on data preparation, model training and field tests.</span></li>
+  </ul>
+</section>
+
+<section id="egitim">
+  <h2>Education</h2>
+  <ul class="deneyim">
+    <li><strong>BSc Computer Engineering · Düzce University</strong><em>09/2023 – 06/2027 (expected)</em></li>
+    <li><strong>English Preparatory Program · Düzce University</strong><em>2022 – 2023</em><span>Preparatory year taught entirely in English.</span></li>
+  </ul>
+</section>
+
+<section id="yetkinlikler">
+  <h2>Technical skills</h2>
+  <dl class="yetkinlik">
+    <dt>Programming</dt><dd>Python, TypeScript, JavaScript, C++, C#, SQL</dd>
+    <dt>Backend</dt><dd>FastAPI, Node.js, Next.js, PostgreSQL, REST API</dd>
+    <dt>Mobile / Web</dt><dd>React, React Native, Capacitor, Electron</dd>
+    <dt>Cybersecurity</dt><dd>Penetration testing, web application security (OWASP Top 10), network security, SIEM and log analysis (QRadar), mobile forensics (MSAB XRY / XAMN), CTF</dd>
+    <dt>Computer vision / AI</dt><dd>OpenCV, YOLO, object detection, media manipulation detection</dd>
+    <dt>Embedded systems</dt><dd>Arduino, ESP32, sensor and motor control</dd>
+    <dt>Infrastructure</dt><dd>Linux, Docker, Git, GitHub Actions</dd>
+    <dt>Languages</dt><dd>Turkish (native), English (upper-intermediate)</dd>
+  </dl>
+</section>
+
+<section id="sertifikalar">
+  <h2>Certifications</h2>
+  <ul class="deneyim">
+    <li><strong>XRY Certification · MSAB Training Academy</strong><em>September 2026</em><span>Logical and physical imaging of mobile devices with XRY, analysis with XAMN.</span></li>
+    <li><strong>Digital Forensics · EMT Cyber</strong><em>September 2026</em></li>
+    <li><strong>Türkiye Siber Vatan Program 2026 · Western Black Sea Development Agency</strong><em>June 2026</em></li>
+    <li><strong>Advanced Python 101, 201, 301, 401 · Turkcell Geleceği Yazanlar</strong><em>December 2023 – January 2024</em></li>
+    <li><strong>Introduction to Penetration Testing · BilgeİŞ</strong><em>March 2023</em></li>
+    <li><strong>R&amp;D Projects · Boenstitü</strong><em>January 2023</em></li>
   </ul>
 </section>
 

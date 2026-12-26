@@ -13,7 +13,8 @@ tr:
   geri: ← Tüm projeler
   dil_adi: English
   kategoriler:
-    guvenlik: Siber güvenlik
+    ticari: Ticari projeler
+    guvenlik: Siber güvenlik ve adli bilişim
     backend: Arka uç ve veritabanı
     mobil-web: Mobil ve web
     donanim: Donanım ve gömülü sistemler
@@ -32,7 +33,8 @@ en:
   geri: ← All projects
   dil_adi: Türkçe
   kategoriler:
-    guvenlik: Cybersecurity
+    ticari: Commercial projects
+    guvenlik: Cybersecurity and digital forensics
     backend: Backend and databases
     mobil-web: Mobile and web
     donanim: Hardware and embedded

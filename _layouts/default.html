@@ -33,6 +33,7 @@
       <nav>
         <a href="{{ ana | relative_url }}#projeler">{{ t.projeler }}</a>
         <a href="{{ ana | relative_url }}#hakkimda">{{ t.hakkimda }}</a>
+        <a href="{{ ana | relative_url }}#deneyim">{{ t.deneyim }}</a>
         <a href="https://github.com/{{ site.github_username }}">GitHub</a>
         {%- if karsi_url %}
         <a class="dil" href="{{ karsi_url | relative_url }}" hreflang="{% if L == 'en' %}tr{% else %}en{% endif %}">{{ t.dil_adi }}</a>
